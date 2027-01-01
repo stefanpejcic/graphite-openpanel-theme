@@ -1,6 +1,6 @@
 # Graphite theme for OpenPanel
 
-Graphite is a theme for the [OpenPanel](https://openpanel.com) user panel in the look of the new OpenAdmin: a dark frame around a calm page, a header with a drawing on every page, neutral grays and one green accent, light and dark.
+Graphite is a theme for the [OpenPanel](https://openpanel.com) user panel: a dark frame around a calm page, a header with a drawing on every page, neutral grays and one green accent, light and dark.
 
 ![Domains page with the Graphite theme: dark menu and top bar, page header with a drawing, and the table of domains](screenshot.png)
 

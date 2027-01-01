@@ -5,5 +5,5 @@ Author URI: https://pejcic.rs
 Version: 1.0.0
 License: OpenPanel EULA
 License URI: https://github.com/stefanpejcic/OpenPanel/blob/main/LICENSE
-Description: The look of the new OpenAdmin for the user panel: a dark frame around a calm page, a header with a drawing on every page, a dashboard that says what needs attention, one green accent, light and dark.
+Description: Dark frame around a calm page, a header with a drawing on every page, a dashboard that says what needs attention, one green accent, light and dark.
 Menu Style: modern
