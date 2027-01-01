@@ -8,7 +8,7 @@ By [Stefan Pejcic](https://pejcic.rs).
 
 ## Install
 
-Needs OpenPanel 2.1.4 or newer.
+Needs OpenPanel 2.2.0 or newer.
 
 As root:
 
